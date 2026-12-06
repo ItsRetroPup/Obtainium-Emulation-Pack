@@ -21,7 +21,16 @@ def generate_category_tables(apps: list[dict[str, Any]]) -> str:
         "and tap the **Add to Obtainium!** links for just the apps you want.\n",
     ]
 
-    for category in sorted(categorized.keys()):
+    # Put the guide's first emulator, RetroArch, before the system sections.
+    category_order = sorted(
+        categorized,
+        key=lambda category: (
+            0 if category == "Emulators: A Multi-System Emulator" else
+            1 if category.startswith("Emulators: ") else 2,
+            category,
+        ),
+    )
+    for category in category_order:
         markdown_sections.append(f"### {category}\n")
         markdown_sections.append("| App | Add to Obtainium | In pack |")
         markdown_sections.append("|-----|------------------|:-------:|")

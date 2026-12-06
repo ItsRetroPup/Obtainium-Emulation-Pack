@@ -10,7 +10,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/RJNY/Obtainium-Emulation-Pack.git
+git clone https://github.com/ItsRetroPup/Obtainium-Emulation-Pack.git
 cd Obtainium-Emulation-Pack
 
 just add-app                    # interactive CLI to add a new app
@@ -43,7 +43,7 @@ pages/
   table.md                       # Generated - app tables (do not edit)
   faq.md                         # FAQ section
   footer.md                      # Short section linking here (stitched into README)
-obtainium-emulation-pack-latest.json           # Release JSON
+RetroPup Starter Pack.json           # Release JSON
 ```
 
 ## Adding a New Application
@@ -161,7 +161,7 @@ A separate workflow (`scheduled-test.yml`) runs daily at ~6 AM Central. It live-
 Before committing, run `just build`, then verify:
 
 - [ ] `just test` passes (all app configs resolve to downloadable APKs)
-- [ ] `obtainium-emulation-pack-latest.json` has been updated
+- [ ] `RetroPup Starter Pack.json` has been updated
 - [ ] `README.md` has been updated
 - [ ] The README table shows a friendly application name (use `nameOverride` if not)
 - [ ] The README table links to the correct homepage (use `urlOverride` if not)

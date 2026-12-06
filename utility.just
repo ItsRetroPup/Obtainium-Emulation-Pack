@@ -30,4 +30,4 @@ _generate-readme: _generate-table
 
 [private]
 _generate-json:
-    @python scripts/minify-json.py src/applications.json obtainium-emulation-pack-latest.json
+    @python scripts/minify-json.py src/applications.json "RetroPup Starter Pack.json"

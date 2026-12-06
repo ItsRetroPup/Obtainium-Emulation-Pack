@@ -34,10 +34,10 @@ from help_formatter import StyledHelpFormatter
 from utils import get_additional_settings, get_application_url, get_display_name, load_dotenv, make_obtainium_link, should_include_app
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-PACK_JSON = REPO_ROOT / "obtainium-emulation-pack-latest.json"
+PACK_JSON = REPO_ROOT / "RetroPup Starter Pack.json"
 APPLICATIONS_JSON = REPO_ROOT / "src" / "applications.json"
 
-RELEASES_URL = "https://github.com/RJNY/Obtainium-Emulation-Pack/releases/tag"
+RELEASES_URL = "https://github.com/ItsRetroPup/Obtainium-Emulation-Pack/releases/tag"
 
 SEMVER_PATTERN = re.compile(r"^v?(\d+)\.(\d+)\.(\d+)$")
 
@@ -451,7 +451,7 @@ def check_working_tree_clean() -> bool:
 def create_versioned_copies(version: str) -> list[Path]:
     copies: list[Path] = []
 
-    versioned = REPO_ROOT / f"obtainium-emulation-pack-{version}.json"
+    versioned = REPO_ROOT / f"RetroPup Starter Pack-{version}.json"
     shutil.copy2(PACK_JSON, versioned)
     copies.append(versioned)
     return copies
@@ -589,7 +589,7 @@ def main() -> None:
         print(f"    3. gh release create {version} --title {version} <assets>")
         print()
         print("  Assets:")
-        print(f"    - obtainium-emulation-pack-{version}.json")
+        print(f"    - RetroPup Starter Pack-{version}.json")
         print()
         return
 

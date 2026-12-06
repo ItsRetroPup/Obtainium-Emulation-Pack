@@ -3,7 +3,7 @@
 <details>
 <summary><strong>Can I install both stable and nightly versions of the same app?</strong></summary>
 <br>
-No. Android only allows one app per package ID. You must choose between stable and nightly for apps like RetroArch, MelonDS, Eden, etc. The pack includes stable versions by default - use the individual "Add to Obtainium!" links above to switch to a nightly if you prefer.
+No. Android only allows one app per package ID. Builds and forks that share a package ID replace each other, so check before switching.
 </details>
 
 <details>
@@ -36,5 +36,5 @@ When you get notified of an update to your track only resource:
 <details>
 <summary><strong>Can configs break?</strong></summary>
 <br>
-Yes. Apps sourced from websites (HTML scraping) can break if the site changes its layout. GitHub-sourced apps are more stable. The pack is <a href="https://github.com/RJNY/Obtainium-Emulation-Pack/actions">tested daily</a> and broken configs are flagged automatically.
+Yes. Apps sourced from websites (HTML scraping) can break if the site changes its layout. GitHub-sourced apps are more stable. See the <a href="https://github.com/ItsRetroPup/Obtainium-Emulation-Pack/actions">test workflows</a> for the latest results.
 </details>

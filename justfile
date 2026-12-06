@@ -56,7 +56,7 @@ adb-screenshot:
 # Push a release JSON to the connected Android device's Downloads folder
 [group('ADB')]
 adb-push:
-    @adb push obtainium-emulation-pack-latest.json /sdcard/Download/obtainium-emulation-pack-latest.json
+    @adb push "RetroPup Starter Pack.json" "/sdcard/Download/RetroPup Starter Pack.json"
 
 # Generate output files
 generate *args:

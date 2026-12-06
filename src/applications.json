@@ -219,10 +219,7 @@
         "Emulators: PlayStation Vita"
       ],
       "allowIdChange": false,
-      "overrideSource": "GitHub",
-      "meta": {
-        "excludeFromExport": true
-      }
+      "overrideSource": "GitHub"
     },
     {
       "id": "com.rfandango.haku_x",
@@ -386,10 +383,7 @@
         "Utilities"
       ],
       "allowIdChange": false,
-      "overrideSource": "GitHub",
-      "meta": {
-        "excludeFromExport": true
-      }
+      "overrideSource": "GitHub"
     },
     {
       "id": "com.droiddeck.launcher",

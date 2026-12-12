@@ -43,30 +43,6 @@
       }
     },
     {
-      "id": "org.scummvm.scummvm",
-      "url": "https://www.scummvm.org/downloads/",
-      "author": "ScummVM",
-      "name": "ScummVM",
-      "preferredApkIndex": 0,
-      "additionalSettings": {
-        "customLinkFilterRegex": "android-arm64-v8a.apk$",
-        "sortByLastLinkSegment": true,
-        "defaultPseudoVersioningMethod": "APKLinkHash",
-        "versionExtractionRegEx": "scummvm-(\\d+(?:\\.\\d+)+)-android",
-        "matchGroupToUse": "$1",
-        "versionDetection": false,
-        "about": "Classic adventure and RPG interpreter"
-      },
-      "categories": [
-        "Emulators: Classic adventure & RPG games"
-      ],
-      "allowIdChange": false,
-      "overrideSource": "HTML",
-      "meta": {
-        "urlOverride": "https://www.scummvm.org"
-      }
-    },
-    {
       "id": "com.flycast.emulator",
       "url": "https://github.com/flyinghead/flycast",
       "author": "flyinghead",
@@ -207,36 +183,6 @@
       "overrideSource": "GitHub"
     },
     {
-      "id": "org.vita3k.emulator",
-      "url": "https://github.com/nckstwrt/Vita3K-Plus",
-      "author": "nckstwrt",
-      "name": "Vita3K Plus",
-      "preferredApkIndex": 0,
-      "additionalSettings": {
-        "about": "PlayStation Vita emulator (compatibility fork)"
-      },
-      "categories": [
-        "Emulators: PlayStation Vita"
-      ],
-      "allowIdChange": false,
-      "overrideSource": "GitHub"
-    },
-    {
-      "id": "com.rfandango.haku_x",
-      "url": "https://github.com/rfandango/hakuX",
-      "author": "rfandango",
-      "name": "Hakux",
-      "preferredApkIndex": 0,
-      "additionalSettings": {
-        "about": "Original Xbox emulator (Adreno fork)"
-      },
-      "categories": [
-        "Emulators: Xbox"
-      ],
-      "allowIdChange": false,
-      "overrideSource": "GitHub"
-    },
-    {
       "id": "com.neogamelab.neostation",
       "url": "https://github.com/misobadev/neostation-frontend",
       "author": "misoba",
@@ -306,39 +252,6 @@
       "overrideSource": "GitHub"
     },
     {
-      "id": "io.github.tufein.duofrost",
-      "url": "https://github.com/Tufein/DuoFrost",
-      "author": "Tufein",
-      "name": "DuoFrost",
-      "preferredApkIndex": 0,
-      "additionalSettings": {
-        "fallbackToOlderReleases": true,
-        "apkFilterRegEx": "DuoFrost-.*\\.apk$",
-        "appName": "DuoFrost",
-        "about": "Lighting effects and LED controls for AYN devices"
-      },
-      "categories": [
-        "Utilities"
-      ],
-      "allowIdChange": false,
-      "overrideSource": "GitHub"
-    },
-    {
-      "id": "pup.app.mimir",
-      "url": "https://github.com/ItsRetroPup/Mimir",
-      "author": "ItsRetroPup",
-      "name": "Mimir",
-      "preferredApkIndex": 0,
-      "additionalSettings": {
-        "about": "On-device ROM library organizer"
-      },
-      "categories": [
-        "Utilities"
-      ],
-      "allowIdChange": false,
-      "overrideSource": "GitHub"
-    },
-    {
       "id": "com.med.sleepmanager",
       "url": "https://github.com/Baggio94/SleepManager",
       "author": "Baggio94",
@@ -354,23 +267,6 @@
       "overrideSource": "GitHub"
     },
     {
-      "id": "com.github.catfriend1.syncthingfork",
-      "url": "https://github.com/researchxxl/syncthing-android",
-      "author": "researchxxl",
-      "name": "Syncthing-Fork",
-      "preferredApkIndex": 0,
-      "additionalSettings": {
-        "verifyLatestTag": true,
-        "apkFilterRegEx": "syncthingfork_release.*\\.apk$",
-        "about": "Continuous file synchronization"
-      },
-      "categories": [
-        "Utilities"
-      ],
-      "allowIdChange": true,
-      "overrideSource": "GitHub"
-    },
-    {
       "id": "com.androosio.thortune",
       "url": "https://github.com/androosio/thortune",
       "author": "androosio",
@@ -381,22 +277,6 @@
       },
       "categories": [
         "Utilities"
-      ],
-      "allowIdChange": false,
-      "overrideSource": "GitHub"
-    },
-    {
-      "id": "com.droiddeck.launcher",
-      "url": "https://github.com/Droid-Deck/DroidDeck",
-      "author": "Droid-Deck",
-      "name": "DroidDeck",
-      "preferredApkIndex": 0,
-      "additionalSettings": {
-        "apkFilterRegEx": "DroidDeck-\\d+(?:\\.\\d+)+\\.apk$",
-        "about": "Steam client with Proton for Android"
-      },
-      "categories": [
-        "PC Emulation"
       ],
       "allowIdChange": false,
       "overrideSource": "GitHub"

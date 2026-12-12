@@ -276,39 +276,6 @@
       "overrideSource": "GitHub"
     },
     {
-      "id": "io.github.tufein.duofrost",
-      "url": "https://github.com/Tufein/DuoFrost",
-      "author": "Tufein",
-      "name": "DuoFrost",
-      "preferredApkIndex": 0,
-      "additionalSettings": {
-        "fallbackToOlderReleases": true,
-        "apkFilterRegEx": "DuoFrost-.*\\.apk$",
-        "appName": "DuoFrost",
-        "about": "Lighting effects and LED controls for AYN devices"
-      },
-      "categories": [
-        "Utilities"
-      ],
-      "allowIdChange": false,
-      "overrideSource": "GitHub"
-    },
-    {
-      "id": "pup.app.mimir",
-      "url": "https://github.com/ItsRetroPup/Mimir",
-      "author": "ItsRetroPup",
-      "name": "Mimir",
-      "preferredApkIndex": 0,
-      "additionalSettings": {
-        "about": "On-device ROM library organizer"
-      },
-      "categories": [
-        "Utilities"
-      ],
-      "allowIdChange": false,
-      "overrideSource": "GitHub"
-    },
-    {
       "id": "com.med.sleepmanager",
       "url": "https://github.com/Baggio94/SleepManager",
       "author": "Baggio94",
@@ -321,23 +288,6 @@
         "Utilities"
       ],
       "allowIdChange": false,
-      "overrideSource": "GitHub"
-    },
-    {
-      "id": "com.github.catfriend1.syncthingfork",
-      "url": "https://github.com/researchxxl/syncthing-android",
-      "author": "researchxxl",
-      "name": "Syncthing-Fork",
-      "preferredApkIndex": 0,
-      "additionalSettings": {
-        "verifyLatestTag": true,
-        "apkFilterRegEx": "syncthingfork_release.*\\.apk$",
-        "about": "Continuous file synchronization"
-      },
-      "categories": [
-        "Utilities"
-      ],
-      "allowIdChange": true,
       "overrideSource": "GitHub"
     },
     {
